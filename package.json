@@ -53,7 +53,7 @@
     "server-only": "0.0.1",
     "sharp": "0.35.5",
     "tailwind-merge": "3.7.1",
-    "unpdf": "2.2.1",
+    "unpdf": "2.2.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -62,19 +62,19 @@
     "@types/busboy": "1.5.5",
     "@types/node": "24.19.2",
     "@types/nodemailer": "8.0.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitest/coverage-v8": "5.1.0",
-    "axe-core": "4.14.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "axe-core": "4.14.1",
     "drizzle-kit": "0.31.11",
     "esbuild": "0.28.2",
     "eslint": "10.15.0",
     "eslint-config-next": "16.4.6",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "prettier": "3.10.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
