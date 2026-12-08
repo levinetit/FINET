@@ -68,13 +68,13 @@
     "axe-core": "4.14.1",
     "drizzle-kit": "0.31.11",
     "esbuild": "0.28.2",
-    "eslint": "10.15.0",
-    "eslint-config-next": "16.4.6",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
     "eslint-config-prettier": "10.1.9",
     "prettier": "3.10.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.1",
     "vitest": "5.1.2"
   }
 }
